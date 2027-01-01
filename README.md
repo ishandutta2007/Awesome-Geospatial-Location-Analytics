@@ -72,34 +72,34 @@ The global geospatial and location analytics market is estimated at **$20B+**, g
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[Elastic ES|QL Geospatial](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
+- **[Elastic ES|QL Geospatial](https://github.com/elastic/elasticsearch)** [![GitHub_Stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
   **Spatial SQL with OGC Simple Feature Access compliance**—`ST_INTERSECTS`, `ST_WITHIN`, `ST_CENTROID_AGG`, `ST_LENGTH` and other functions designed to match PostGIS conventions so GIS experts can migrate easily. **Spatial joins via ENRICH** work at query time. **Best for**: teams already on Elasticsearch wanting spatial SQL without a separate GIS platform (technical preview).
 
-- **[deck.gl](https://github.com/visgl/deck.gl)** [![GitHub stars](https://img.shields.io/github/stars/visgl/deck.gl?style=social&color=white)](https://github.com/visgl/deck.gl/stargazers)  
+- **[deck.gl](https://github.com/visgl/deck.gl)** [![GitHub_Stars](https://img.shields.io/github/stars/visgl/deck.gl?style=social&color=white)](https://github.com/visgl/deck.gl/stargazers)  
   **WebGL2/WebGPU-powered framework for visual exploratory data analysis of large geospatial datasets**—powers Foursquare Studio and Kepler.gl with high-performance, GPU-accelerated map layers.
 
-- **[QGIS](https://github.com/qgis/QGIS)** [![GitHub stars](https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white)](https://github.com/qgis/QGIS/stargazers)  
+- **[QGIS](https://github.com/qgis/QGIS)** [![GitHub_Stars](https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white)](https://github.com/qgis/QGIS/stargazers)  
   **Leading open-source desktop GIS** with a broad plugin ecosystem—the most widely used open-source GIS for full-featured desktop spatial analysis, cartography, and geoprocessing.
 
-- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** [![GitHub stars](https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white)](https://github.com/keplergl/kepler.gl/stargazers)  
+- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** [![GitHub_Stars](https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white)](https://github.com/keplergl/kepler.gl/stargazers)  
   **Powerful open-source geospatial analysis tool** for large-scale datasets built on deck.gl—enables browser-based exploration of millions of location points.
 
-- **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** [![GitHub stars](https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=social&color=white)](https://github.com/maplibre/maplibre-gl-js/stargazers)  
+- **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** [![GitHub_Stars](https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=social&color=white)](https://github.com/maplibre/maplibre-gl-js/stargazers)  
   **Open-source TypeScript library for publishing interactive vector tile maps** on the web—community-maintained fork of Mapbox GL JS.
 
-- **[H3](https://github.com/uber/h3)** [![GitHub stars](https://img.shields.io/github/stars/uber/h3?style=social&color=white)](https://github.com/uber/h3/stargazers)  
+- **[H3](https://github.com/uber/h3)** [![GitHub_Stars](https://img.shields.io/github/stars/uber/h3?style=social&color=white)](https://github.com/uber/h3/stargazers)  
   **Hexagonal hierarchical geospatial indexing system**—standardizes spatial aggregation, mobility indexing, and spatial joins at scale.
 
-- **[PostGIS](https://github.com/postgis/postgis)** [![GitHub stars](https://img.shields.io/github/stars/postgis/postgis?style=social&color=white)](https://github.com/postgis/postgis/stargazers)  
+- **[PostGIS](https://github.com/postgis/postgis)** [![GitHub_Stars](https://img.shields.io/github/stars/postgis/postgis?style=social&color=white)](https://github.com/postgis/postgis/stargazers)  
   **Spatial database extender for PostgreSQL**—adds geometry/geography types, GiST spatial indexing, and hundreds of OGC-compliant spatial SQL functions.
 
-- **[Martin](https://github.com/maplibre/martin)** [![GitHub stars](https://img.shields.io/github/stars/maplibre/martin?style=social&color=white)](https://github.com/maplibre/martin/stargazers)  
+- **[Martin](https://github.com/maplibre/martin)** [![GitHub_Stars](https://img.shields.io/github/stars/maplibre/martin?style=social&color=white)](https://github.com/maplibre/martin/stargazers)  
   **Blazing-fast, lightweight Rust vector tile server** generating Mapbox Vector Tiles (MVT) directly from PostGIS, MBTiles, and PMTiles.
 
-- **[Tegola](https://github.com/go-spatial/tegola)** [![GitHub stars](https://img.shields.io/github/stars/go-spatial/tegola?style=social&color=white)](https://github.com/go-spatial/tegola/stargazers)  
+- **[Tegola](https://github.com/go-spatial/tegola)** [![GitHub_Stars](https://img.shields.io/github/stars/go-spatial/tegola?style=social&color=white)](https://github.com/go-spatial/tegola/stargazers)  
   **Open-source vector tile server written in Go**—delivers Mapbox Vector Tiles from PostGIS and GeoPackage data sources.
 
-- **[GeoLibre](https://github.com/opengeos/GeoLibre)** [![GitHub stars](https://img.shields.io/github/stars/opengeos/GeoLibre?style=social&color=white)](https://github.com/opengeos/GeoLibre/stargazers)  
+- **[GeoLibre](https://github.com/opengeos/GeoLibre)** [![GitHub_Stars](https://img.shields.io/github/stars/opengeos/GeoLibre?style=social&color=white)](https://github.com/opengeos/GeoLibre/stargazers)  
   **Free, open-source, lightweight cloud-native GIS platform**—runs in web browsers, desktop, mobile, and Jupyter notebooks using MapLibre GL JS, DuckDB-WASM Spatial, and deck.gl.
 
 - **[CitySense](https://pypi.org/project/citysense/)**  
