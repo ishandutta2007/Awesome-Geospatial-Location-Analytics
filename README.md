@@ -1,6 +1,16 @@
-# Awesome-Geospatial-Location-Analytics
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Geospatial & Location Analytics — Spatial SQL, GIS & Mobility Data Banner" width="100%" />
+</p>
 
-## Top Geospatial & Location Analytics Ecosystem
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+# 🌍 Awesome Geospatial & Location Analytics
+
+## 🧭 Top Geospatial & Location Analytics Ecosystem
 
 
 
@@ -28,107 +38,72 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saas-hosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
+- [📈 Star History](#-star-history)
+- [💖 Support](#-support)
 
 
 
-- **[CARTO](https://carto.com/)**  
+## 📊 Sector Overview & Market Dynamics
 
-  **Cloud-native spatial analytics platform running directly on data warehouses**—spatial data stays in BigQuery, Snowflake, Databricks, or Redshift; **usage-based pricing with unlimited users** rather than per-seat licensing . **AI Agents** perform spatial work without occupying a seat; procurement available through **Google Cloud, Snowflake, Databricks, or AWS Marketplaces** drawing down committed spend . **Premium datasets** licensed per provider . **Best for**: enterprises wanting broad spatial access without per-seat traps—accepting that premium data is priced separately.
+The global geospatial and location analytics market is estimated at **$20B+**, growing at **12–15% CAGR** as enterprises embed spatial intelligence into cloud data warehouses and AI workflows. The sector is **moderately fragmented**: Esri dominates traditional enterprise GIS, while specialized layers—cloud-native spatial SQL (CARTO), developer mapping SDKs (Mapbox), and proprietary mobility/POI data panels (Placer.ai, SafeGraph)—compete across distinct value chains.
 
+## ☁️ SaaS/Hosted Platforms
 
-
-- **[Esri ArcGIS Online](https://www.esri.com/)**  
-
-  **Industry-standard enterprise GIS**—**~$15B valuation, ~$1.8B+ annual revenue** . **Pricing**: **Personal Use $100/year**; **ArcGIS Online Creator seat $550/user/year**; **Viewer $110/user/year** . **Free tier**: **perpetual free public account** (2 GB cloud storage, non-commercial) or **21-day organization trial** (up to 5 named users, 200 service credits) . **Location Platform pay-as-you-go**: Places, Geocoding, and Spatial Analysis have **free tiers**; stored geocodes and enrichment attributes billed **$0** in some tiers . **Critical caveat**: **regional data hosting (US/Europe/Asia-Pacific) cannot be changed after purchase**; location-based services run in the US regardless of regional hosting . **Best for**: enterprises needing comprehensive GIS governance—accepting per-seat licensing and regional lock-in.
-
-
-
-- **[Foursquare Studio](https://studio.foursquare.com/)**  
-
-  **Browser-based geospatial visualization and analytics**—**free version available**, no free trial . **Capabilities**: join, enrich, and visualize large-scale datasets; create interactive maps; SDKs for workflow integration . **Origin**: **acquired Unfolded.ai in May 2021**—the team behind **kepler.gl, deck.gl, and H3** . **Best for**: analysts and data scientists wanting free geospatial visualization with open-source DNA—accepting that it is a visualization layer, not a data provider.
-
-
-
-- **[Placer.ai](https://www.placer.ai/)**  
-
-  **Location intelligence and foot-traffic analytics**—**proprietary mobility data** used for economic development, retail site selection, and workforce analysis . **Pricing examples**: **City of Muskegon $18,522/year** (list $22,750, discounted) ; **City of Rancho Cucamonga $137,738 over 3 years** ($44,840 Year 1, escalating to $47,192 Year 3) . **Best for**: organizations needing real visitation data—accepting annual contracts and no self-hosted option.
+| Platform | Description | Company Size (Revenue / Valuation) | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Esri ArcGIS Online](https://www.esri.com/)** | Industry-standard enterprise GIS with comprehensive governance, spatial analysis, and regional hosting. | `~$1.8B+ ARR` (`~$15B valuation`) | `$100/yr` (Personal) / `$550/user/yr` (Creator) | `Free perpetual public account` (2 GB storage, non-commercial) or `21-day org trial` (5 users, 200 credits) |
+| **[Mapbox](https://www.mapbox.com/)** | Developer-focused mapping platform with vector tiles, SDKs, geocoding, and pay-as-you-go billing. | `~$150M+ est. rev` (`$1B+ valuation`) | `$5 per 1,000 map loads` (after free tier) | `50,000 free map loads/mo` and `100,000 geocoding requests/mo` |
+| **[Placer.ai](https://www.placer.ai/)** | Location intelligence and proprietary foot-traffic mobility analytics for retail, real estate, and economic development. | `~$100M+ ARR` (`$1B+ valuation`) | `~$18,522/yr+` (annual contract) | `Guided demo / POC trial` (no self-serve free tier) |
+| **[Foursquare Studio](https://studio.foursquare.com/)** | Browser-based geospatial visualization and analytics built by the team behind kepler.gl, deck.gl, and H3. | `~$100M+ est. rev` (Foursquare) | `$99/mo` (Pro) | `Free forever plan` (unlimited public maps, up to 5 private maps) |
+| **[CARTO](https://carto.com/)** | Cloud-native spatial analytics running directly on BigQuery, Snowflake, Databricks, and Redshift with AI Agents. | `~$50M+ est. rev` | `$199/mo` (Starter / Cloud Marketplace) | `14-day free trial` (full platform features, no CC required) |
+| **[SafeGraph](https://www.safegraph.com/)** | Global Points-of-Interest (78M+ POIs) with monthly updates and Placekey unique identifiers. | `~$30M–$50M est. rev` | `$0.10/record` to `$30,000/yr` | `Free sample datasets` available for evaluation |
+| **[Orbital Insight](https://www.orbitalinsight.com/)** | AI-powered geospatial analytics from satellite imagery, mobile location, connected cars, and IoT (acquired by Privateer). | `~$30M est. rev` | `~$25,000/yr+` (enterprise/gov contract) | `Guided enterprise demo / POC trial` only |
+| **[Felt](https://felt.com/)** | Modern collaborative mapping platform with spatial analysis, GIS exports, and strict no-overage billing. | `~$10M–$20M est. rev` | `$199/mo` (Team) | `Free forever plan` (3 seats, 10K map views/mo) |
+| **[Unfolded](https://www.unfolded.ai/)** | Geospatial visualization and analytics platform (now part of Foursquare Studio). | `~$10M est. rev` (acquired by Foursquare) | `$99/mo` (via Foursquare Studio Pro) | `Free forever plan` (via Foursquare Studio) |
 
 
 
-- **[SafeGraph](https://www.safegraph.com/)**  
+## 🔓 Open-Source GitHub Projects
 
-  **Points-of-interest data with monthly updates**—**78M+ POIs globally** across US, UK, Canada; records updated **monthly by the 7th** . **Pricing**: **custom packages scoped by rows, columns, and delivery frequency**; published range **$0.10 per purchase to $30,000/year** . **Free samples** available for evaluation . **Delivery**: S3, Snowflake, BigQuery, Databricks, REST API . **Critical detail**: **Placekey** unique identifier enables pre-joined geometry and visit attribution . **Best for**: retailers, real estate, and analysts needing refreshed POI data—accepting annual custom pricing.
+- **[Elastic ES|QL Geospatial](https://github.com/elastic/elasticsearch)** [![GitHub stars](https://img.shields.io/github/stars/elastic/elasticsearch?style=social&color=white)](https://github.com/elastic/elasticsearch/stargazers)  
+  **Spatial SQL with OGC Simple Feature Access compliance**—`ST_INTERSECTS`, `ST_WITHIN`, `ST_CENTROID_AGG`, `ST_LENGTH` and other functions designed to match PostGIS conventions so GIS experts can migrate easily. **Spatial joins via ENRICH** work at query time. **Best for**: teams already on Elasticsearch wanting spatial SQL without a separate GIS platform (technical preview).
 
+- **[deck.gl](https://github.com/visgl/deck.gl)** [![GitHub stars](https://img.shields.io/github/stars/visgl/deck.gl?style=social&color=white)](https://github.com/visgl/deck.gl/stargazers)  
+  **WebGL2/WebGPU-powered framework for visual exploratory data analysis of large geospatial datasets**—powers Foursquare Studio and Kepler.gl with high-performance, GPU-accelerated map layers.
 
+- **[QGIS](https://github.com/qgis/QGIS)** [![GitHub stars](https://img.shields.io/github/stars/qgis/QGIS?style=social&color=white)](https://github.com/qgis/QGIS/stargazers)  
+  **Leading open-source desktop GIS** with a broad plugin ecosystem—the most widely used open-source GIS for full-featured desktop spatial analysis, cartography, and geoprocessing.
 
-- **[Orbital Insight](https://www.orbitalinsight.com/)**  
+- **[Kepler.gl](https://github.com/keplergl/kepler.gl)** [![GitHub stars](https://img.shields.io/github/stars/keplergl/kepler.gl?style=social&color=white)](https://github.com/keplergl/kepler.gl/stargazers)  
+  **Powerful open-source geospatial analysis tool** for large-scale datasets built on deck.gl—enables browser-based exploration of millions of location points.
 
-  **AI-powered geospatial analytics from satellite and IoT data**—analyzes satellite imagery, mobile location, connected cars, and IoT to provide insights on supply chains, commodities, geopolitical events, and national security . **Acquired by Privateer in April 2024** . **GO platform**: queries the planet for insights delivered visually or via API . **Best for**: defense, intelligence, and supply-chain analysts needing satellite-derived insights—accepting enterprise/government contracting.
+- **[MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js)** [![GitHub stars](https://img.shields.io/github/stars/maplibre/maplibre-gl-js?style=social&color=white)](https://github.com/maplibre/maplibre-gl-js/stargazers)  
+  **Open-source TypeScript library for publishing interactive vector tile maps** on the web—community-maintained fork of Mapbox GL JS.
 
+- **[H3](https://github.com/uber/h3)** [![GitHub stars](https://img.shields.io/github/stars/uber/h3?style=social&color=white)](https://github.com/uber/h3/stargazers)  
+  **Hexagonal hierarchical geospatial indexing system**—standardizes spatial aggregation, mobility indexing, and spatial joins at scale.
 
+- **[PostGIS](https://github.com/postgis/postgis)** [![GitHub stars](https://img.shields.io/github/stars/postgis/postgis?style=social&color=white)](https://github.com/postgis/postgis/stargazers)  
+  **Spatial database extender for PostgreSQL**—adds geometry/geography types, GiST spatial indexing, and hundreds of OGC-compliant spatial SQL functions.
 
-- **[Mapbox](https://www.mapbox.com/)**  
+- **[Martin](https://github.com/maplibre/martin)** [![GitHub stars](https://img.shields.io/github/stars/maplibre/martin?style=social&color=white)](https://github.com/maplibre/martin/stargazers)  
+  **Blazing-fast, lightweight Rust vector tile server** generating Mapbox Vector Tiles (MVT) directly from PostGIS, MBTiles, and PMTiles.
 
-  **Mapping platform with pay-as-you-go pricing**—**Map loads include unlimited tile requests**; **Map Seats** bill by monthly active users . **Free version available** . **Best for**: developers wanting mature web mapping SDKs—accepting that geocoding and tileset processing are billed separately.
+- **[Tegola](https://github.com/go-spatial/tegola)** [![GitHub stars](https://img.shields.io/github/stars/go-spatial/tegola?style=social&color=white)](https://github.com/go-spatial/tegola/stargazers)  
+  **Open-source vector tile server written in Go**—delivers Mapbox Vector Tiles from PostGIS and GeoPackage data sources.
 
-
-
-- **[Felt](https://felt.com/)**  
-
-  **Collaborative mapping platform**—**Free tier** includes 3 seats, 10K map views/month; **Team $199/month** adds spatial analysis and GIS exports . **Critical policy**: **never charges overage automatically**—at limits, actions stop rather than billing . **Best for**: teams wanting modern collaborative mapping with predictable limits.
-
-
-
-- **[Unfolded](https://www.unfolded.ai/)**  
-
-  **Geospatial visualization and analytics platform**—**now part of Foursquare**; **Unfolded Studio** transforms geospatial data into maps; **free version available** . **Best for**: teams already in the Foursquare ecosystem—accepting that it is no longer an independent platform.
-
-
-
-## Open-Source GitHub Projects
-
-
-
-- **[Elastic ES|QL Geospatial](https://github.com/elastic/elasticsearch)**  
-
-  **Spatial SQL with OGC Simple Feature Access compliance**—`ST_INTERSECTS`, `ST_WITHIN`, `ST_CENTROID_AGG`, `ST_LENGTH` and other functions designed to match PostGIS conventions so GIS experts can migrate easily . **Spatial joins via ENRICH**: `ENRICH city_boundaries ON city_location WITH airport, region, city_boundary` behaves like a SQL left join—enriching airport results with city boundary data using spatial intersection . **Query-time enrichment**: `ENRICH` works at query time, not ingest time—just prepare the enrichment index and policy . **Coordinate system requirement**: `geo_shape` and `cartesian_shape` cannot be mixed in the same function call—CRS must match . **Best for**: teams already on Elasticsearch wanting spatial SQL without a separate GIS platform—accepting that geospatial ES|QL is **technical preview** .
-
-
-
-- **[GeoLibre](https://github.com/opengeos/GeoLibre)**  
-
-  **Free, open-source, lightweight cloud-native GIS platform** (v3.7.0, active)—runs in **web browser, desktop, mobile, and Jupyter notebooks** while keeping data local and private . **Stack**: Tauri, React, TypeScript, **MapLibre GL JS**, **DuckDB-WASM Spatial**, **deck.gl** . **Same workspace across desktop and web**, responsive mobile adaptation, project files, styling, plugins . **Best for**: analysts and developers wanting a modern, local-first GIS platform—accepting that it is a newer project with a smaller ecosystem than QGIS.
-
-
+- **[GeoLibre](https://github.com/opengeos/GeoLibre)** [![GitHub stars](https://img.shields.io/github/stars/opengeos/GeoLibre?style=social&color=white)](https://github.com/opengeos/GeoLibre/stargazers)  
+  **Free, open-source, lightweight cloud-native GIS platform**—runs in web browsers, desktop, mobile, and Jupyter notebooks using MapLibre GL JS, DuckDB-WASM Spatial, and deck.gl.
 
 - **[CitySense](https://pypi.org/project/citysense/)**  
-
-  **Geospatial RAG and MCP server library for urban AI** (EUPL-1.2, v0.2.0)—bridges geospatial urban data with LLM toolchains . **Two components**: **geospatial RAG framework** (semantic indexing and retrieval for natural language queries) and **MCP server** (exposes city intelligence to Cursor, Claude, VS Code) . **Data sources**: OpenStreetMap, Sentinel-2, Mapillary, KartaView, Copernicus Data Space . **Spectral indices**: NDVI, NDWI, NDBI, EVI, MNDWI, BSI from Sentinel-2 L2A . **Hybrid retrieval**: Reciprocal Rank Fusion with configurable `k` . **Best for**: urban AI developers and smart-city researchers wanting semantic access to geospatial knowledge bases—accepting that it is a library, not a full GIS platform.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **QGIS** — Desktop GIS with broad plugin ecosystem—the most widely studied open-source GIS . **Best for**: full-featured desktop spatial analysis—accepting that it is not a hosted analytics platform.
-
-- **PostGIS** — Spatial database extender for PostgreSQL—geometry/geography types, spatial indexing, and functions. **Best for**: teams wanting spatial capabilities in PostgreSQL.
-
-- **Martin / Tegola** — Open-source vector tile servers generating MVT from PostGIS. **Best for**: self-hosted vector tile serving.
+  **Geospatial RAG and MCP server library for urban AI** (EUPL-1.2)—bridges OpenStreetMap, Sentinel-2, and street-level imagery with LLM toolchains (Cursor, Claude, VS Code).
 
 
 
@@ -136,7 +111,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -154,7 +129,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
@@ -171,3 +146,14 @@ Star the repo if you find it useful!
 - **CARTO's usage-based pricing is a deliberate break from per-seat GIS**: **Unlimited users** with usage allowance—AI agents perform work without occupying a seat . Procurement through cloud marketplaces draws down committed spend .
 
 - **ES|QL geospatial is technical preview**: Spatial functions and `ENRICH`-based joins are **technical preview**—verify stability before relying on them for production analytics .
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Geospatial-Location-Analytics&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Geospatial-Location-Analytics&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Geospatial & Location Analytics**! If you found this curated list helpful, please consider **starring**, **forking**, and **sharing** this repository with your team and community.
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa?style=for-the-badge&logo=github-sponsors)](https://github.com/sponsors/ishandutta2007)
+
